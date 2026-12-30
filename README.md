@@ -1,6 +1,4 @@
-I like building things. Websites, apps, a robot once.
-
-These days it's mostly websites, for people who read way too many web novels.
+I make websites and apps for people who read way too many web novels.
 
 - [RandomTranslator](https://randomtranslator.com) puts Chinese web novels into English.
 - [DaoSearch](https://daosearch.io) helps you find the next one.
