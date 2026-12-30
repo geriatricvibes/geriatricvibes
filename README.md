@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="robot-night.webp">
-  <img src="robot.webp" width="300" alt="A small black robot on four wheels, with a camera on top and green light underneath">
-</picture>
-
 I like building things. Websites, apps, a robot once.
 
 These days it's mostly websites, for people who read way too many web novels.
